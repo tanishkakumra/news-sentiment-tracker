@@ -57,7 +57,7 @@ def main():
     new_data = pd.DataFrame(rows)
 
     # Append to existing CSV, or create it if it doesn't exist
-    file_path = "sentiment_data.csv"
+    file_path = "/Users/tanishkakumra/projects/news_sentiment_tracker/sentiment_data.csv"
     if os.path.exists(file_path):
         existing_data = pd.read_csv(file_path)
         combined = pd.concat([existing_data, new_data], ignore_index=True)
